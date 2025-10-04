@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    .container {
+    display: flex; /* This enables flexbox */
+    justify-content: space-between; /* Distributes space between items */
+    align-items: center; /* Centers items vertically */
+    gap: 10px; /* Space between items */
+    padding: 20px;
+    background-color: #f0f0f0;
+    height: 200px;
+    border: 2px solid #333;
+}
+
+.box {
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    flex: 1; /* Makes boxes flexible and equal width */
+}
+
+.box1 {
+    background-color: #ff6b6b;
+}
+
+.box2 {
+    background-color: #4ecdc4;
+}
+
+.box3 {
+    background-color: #45b7d1;
+}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+    </div>
+</body>
+</html>
